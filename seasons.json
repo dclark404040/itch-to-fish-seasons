@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "updated": "2026-12-18T16:25:42Z",
-  "rulesChecked": "2026-12-18",
+  "updated": "2026-12-24T23:00:00Z",
+  "rulesChecked": "2026-11-17",
   "regsCheckedBy": "seasons-check",
   "speciesRules": {},
   "speciesZones": {
     "spotted-seatrout": {
       "source": "https://myfwc.com/fishing/saltwater/recreational/spotted-seatrout/",
-      "checked": "2026-11-17",
+      "checked": "2026-12-25",
       "zones": [
         {
           "id": "panhandle",
@@ -242,7 +242,7 @@
     },
     "red-snapper": {
       "source": "https://myfwc.com/fishing/saltwater/recreational/snappers/",
-      "checked": "2026-11-25",
+      "checked": "2026-12-25",
       "zones": [
         {
           "id": "gulf",
@@ -301,6 +301,10 @@
               },
               {
                 "from": "2026-10-09",
+                "to": "2026-10-22"
+              },
+              {
+                "from": "2026-10-23",
                 "to": "2026-10-25"
               },
               {
@@ -329,7 +333,7 @@
               }
             ],
             "prohibited": false,
-            "notes": "Gulf state and federal waters, private vessels (Gulf state waters run to 9 miles). 2 per person, 16 in total length, in the 10-fish snapper aggregate. Charter captain and crew: zero. Open only on the 2026 dates listed."
+            "notes": "Gulf state and federal waters, private vessels (Gulf state waters run to 9 miles). 2 per person, 16 in total length, in the 10-fish snapper aggregate. Charter captain and crew: zero. Open only on the 2026 dates listed, with 22 extra days added on 2026-11-24: December 1 to 31 daily, then January 1 to 4, 2027 (FWC news release 11-24-2026 and the FWC snappers page, read 2026-12-15). FWC has not announced any 2027 season dates yet."
           }
         },
         {
@@ -373,10 +377,14 @@
               {
                 "from": "2026-10-09",
                 "to": "2026-10-22"
+              },
+              {
+                "from": "2026-12-01",
+                "to": "2026-12-31"
               }
             ],
             "prohibited": false,
-            "notes": "Atlantic state and federal waters: closed. The 2026 Exempted Fishing Permit season ran Oct. 9 to 22 and is over (1 per person, no minimum size, no retention by for-hire captain or crew, 10-fish snapper-grouper aggregate). FWC lists red snapper as closed in Atlantic state and federal waters; check the Atlantic red snapper page for any future season."
+            "notes": "Atlantic state and federal waters: closed except the 2026 Exempted Fishing Permit (EFP) days, October 9 to 22 and, added 2026-11-24, December 1 to 31 (FWC news release 11-24-2026, atlantic-red-snapper-1126). Private anglers and for-hire operations must follow the EFP program rules: declare every trip in the FWC Atlantic Red Snapper Reporting app, 1 per person, no minimum size, single hook and line (spearfishing allowed), no retention by for-hire captain or crew, 10-fish snapper-grouper aggregate. Red snapper is closed in Atlantic state and federal waters otherwise; no 2027 season has been announced."
           },
           "regsFed": "same"
         }
@@ -384,7 +392,7 @@
     },
     "gag-grouper": {
       "source": "https://myfwc.com/fishing/saltwater/recreational/groupers/",
-      "checked": "2026-11-17",
+      "checked": "2026-12-26",
       "zones": [
         {
           "id": "gulf",
@@ -503,7 +511,7 @@
     },
     "black-grouper": {
       "source": "https://myfwc.com/fishing/saltwater/recreational/groupers/",
-      "checked": "2026-11-17",
+      "checked": "2026-12-26",
       "zones": [
         {
           "id": "gulf",
@@ -552,7 +560,17 @@
             "closed": [],
             "open": null,
             "prohibited": false,
-            "notes": "Gulf state waters (not Monroe County) and Gulf federal waters: open year-round in state waters; federal waters are closed Feb. 1 to March 31 seaward of 20 fathoms. 24 in total length, up to 4 per person within the 4-grouper aggregate; charter captain and crew: zero in state waters."
+            "notes": "Gulf state waters (not Monroe County): black grouper stays open all year. 24 in total length, up to 4 per person within the 4-grouper aggregate; charter captain and crew: zero in state waters. Gulf federal waters are closed January 1 to June 30 from 2027."
+          },
+          "regsFed": {
+            "closed": [
+              {
+                "from": "01-01",
+                "to": "06-30",
+                "since": "2027-01-01"
+              }
+            ],
+            "notes": "Gulf federal waters: closed January 1 to June 30 every year from 2027, with no fish kept, so the season is July 1 to December 31. The closure covers black, scamp, yellowfin and yellowmouth grouper (50 CFR 622.34(h), 91 FR 36545)."
           }
         },
         {
@@ -608,7 +626,7 @@
     },
     "red-grouper": {
       "source": "https://myfwc.com/fishing/saltwater/recreational/groupers/",
-      "checked": "2026-11-17",
+      "checked": "2026-12-26",
       "zones": [
         {
           "id": "gulf",
@@ -657,7 +675,7 @@
             "closed": [],
             "open": null,
             "prohibited": false,
-            "notes": "Gulf state waters (not Monroe County) and Gulf federal waters: 20 in total length, 2 per person within the 4-grouper aggregate; federal waters closed Feb. 1 to March 31 seaward of 20 fathoms; state charter captain and crew: zero."
+            "notes": "Gulf state waters (not Monroe County) and Gulf federal waters: open year-round. 20 in total length, 2 per person within the 4-grouper aggregate; state charter captain and crew: zero. The February and March closure beyond 20 fathoms ended on October 2, 2026 (91 FR 63502)."
           }
         },
         {
@@ -713,7 +731,7 @@
     },
     "scamp": {
       "source": "https://myfwc.com/fishing/saltwater/recreational/groupers/",
-      "checked": "2026-11-17",
+      "checked": "2026-12-26",
       "zones": [
         {
           "id": "gulf",
@@ -759,10 +777,27 @@
             "minIn": 16,
             "maxIn": null,
             "bag": 4,
-            "closed": [],
+            "closed": [
+              {
+                "from": "01-01",
+                "to": "06-30",
+                "since": "2027-01-01",
+                "until": "2027-12-31"
+              }
+            ],
             "open": null,
             "prohibited": false,
-            "notes": "Gulf state waters (not Monroe County) and Gulf federal waters: 16 in total length, up to 4 per person within the 4-grouper aggregate; federal waters closed Feb. 1 to March 31 seaward of 20 fathoms."
+            "notes": "Gulf state waters (not Monroe County): closed January 1 to June 30, 2027, for scamp and yellowmouth grouper (FWC Executive Order 26-46), the same dates as in federal waters. The order ends July 1, 2027, so check FWC for 2028. 16 in total length, up to 4 per person within the 4-grouper aggregate."
+          },
+          "regsFed": {
+            "closed": [
+              {
+                "from": "01-01",
+                "to": "06-30",
+                "since": "2027-01-01"
+              }
+            ],
+            "notes": "Gulf federal waters: closed January 1 to June 30 every year from 2027, with no fish kept, so the season is July 1 to December 31. The closure covers black, scamp, yellowfin and yellowmouth grouper (50 CFR 622.34(h), 91 FR 36545)."
           }
         },
         {
@@ -812,13 +847,28 @@
             "prohibited": false,
             "notes": "Atlantic state and federal waters, including all state waters of Monroe County: open May 1 to Dec. 31, closed Jan. 1 to April 30. 20 in total length, up to 3 per person within the 3-grouper aggregate."
           },
-          "regsFed": "same"
+          "regsFed": {
+            "minIn": 20,
+            "maxIn": null,
+            "bag": 1,
+            "vessel": null,
+            "closed": [
+              {
+                "from": "01-01",
+                "to": "04-30"
+              }
+            ],
+            "open": null,
+            "prohibited": false,
+            "notes": "Atlantic federal waters: 20 in total length, no more than 1 scamp or yellowmouth grouper combined within the 3-fish grouper and tilefish aggregate (50 CFR 622.185(b)(1), 622.187(b)(2)(v), eCFR text dated 2026-12-22); closed Jan. 1 to April 30 (622.183(b)(1)). FWC lists 3 per person within the aggregate for state waters.",
+            "confidence": "verified"
+          }
         }
       ]
     },
     "red-hind": {
       "source": "https://myfwc.com/fishing/saltwater/recreational/groupers/",
-      "checked": "2026-11-17",
+      "checked": "2026-12-25",
       "zones": [
         {
           "id": "gulf",
@@ -1028,7 +1078,7 @@
     },
     "hogfish": {
       "source": "https://myfwc.com/fishing/saltwater/recreational/hogfish/",
-      "checked": "2026-11-17",
+      "checked": "2026-12-26",
       "zones": [
         {
           "id": "gulf",
@@ -1125,13 +1175,14 @@
             "open": null,
             "prohibited": false,
             "notes": "Atlantic: all state and federal waters south of Cape Sable, including the whole Florida Keys. Open May 1 to Oct. 31, closed Nov. 1 to April 30. 16 in fork length, 1 per harvester. Special rules apply in Biscayne National Park."
-          }
+          },
+          "regsFed": "same"
         }
       ]
     },
     "gray-triggerfish": {
       "source": "https://myfwc.com/fishing/saltwater/recreational/triggerfish/",
-      "checked": "2026-11-17",
+      "checked": "2026-12-25",
       "zones": [
         {
           "id": "gulf",
@@ -1240,7 +1291,7 @@
     },
     "greater-amberjack": {
       "source": "https://myfwc.com/fishing/saltwater/recreational/amberjack/",
-      "checked": "2026-11-17",
+      "checked": "2026-12-25",
       "zones": [
         {
           "id": "gulf",
@@ -1359,7 +1410,7 @@
     },
     "vermilion-snapper": {
       "source": "https://myfwc.com/fishing/saltwater/recreational/snappers/",
-      "checked": "2026-11-17",
+      "checked": "2026-12-25",
       "zones": [
         {
           "id": "gulf",
@@ -1459,7 +1510,7 @@
     },
     "lane-snapper": {
       "source": "https://myfwc.com/fishing/saltwater/recreational/snappers/",
-      "checked": "2026-11-17",
+      "checked": "2026-12-25",
       "zones": [
         {
           "id": "gulf",
@@ -1559,7 +1610,7 @@
     },
     "black-sea-bass": {
       "source": "https://myfwc.com/fishing/saltwater/recreational/black-sea-bass/",
-      "checked": "2026-11-17",
+      "checked": "2026-12-26",
       "zones": [
         {
           "id": "gulf",
@@ -1659,7 +1710,7 @@
     },
     "king-mackerel": {
       "source": "https://myfwc.com/fishing/saltwater/recreational/king-mackerel/",
-      "checked": "2026-11-17",
+      "checked": "2026-12-25",
       "zones": [
         {
           "id": "gulf",
@@ -1751,13 +1802,24 @@
             "open": null,
             "prohibited": false,
             "notes": "Atlantic state waters (excluding Monroe County): 24 in fork length, 2 per harvester, open year-round."
+          },
+          "regsFed": {
+            "minIn": 24,
+            "maxIn": null,
+            "bag": 3,
+            "vessel": null,
+            "closed": [],
+            "open": null,
+            "prohibited": false,
+            "notes": "Atlantic federal waters: 24 in fork length, 3 per person, open year-round (50 CFR 622.380(b) and 622.382(a)(1)(i), eCFR text dated 2026-12-22). FWC's state-waters rule is 2 per harvester.",
+            "confidence": "verified"
           }
         }
       ]
     },
     "snook": {
       "source": "https://myfwc.com/fishing/saltwater/recreational/snook/",
-      "checked": "2026-11-17",
+      "checked": "2026-12-25",
       "zones": [
         {
           "id": "panhandle",
@@ -2063,7 +2125,7 @@
     },
     "redfish": {
       "source": "https://myfwc.com/fishing/saltwater/recreational/red-drum/",
-      "checked": "2026-11-17",
+      "checked": "2026-12-25",
       "zones": [
         {
           "id": "panhandle",
@@ -2087,7 +2149,8 @@
             "closed": [],
             "open": null,
             "prohibited": false,
-            "notes": "4-fish vessel limit. For-hire captain and crew may not retain a bag limit. 1 per person per day, 18 to 27 in total length, open year-round."
+            "notes": "4-fish vessel limit. For-hire captain and crew may not retain a bag limit. 1 per person per day, 18 to 27 in total length, open year-round.",
+            "vessel": 4
           }
         },
         {
@@ -2112,7 +2175,8 @@
             "closed": [],
             "open": null,
             "prohibited": false,
-            "notes": "4-fish vessel limit. For-hire captain and crew may not retain a bag limit. 1 per person per day, 18 to 27 in total length, open year-round."
+            "notes": "4-fish vessel limit. For-hire captain and crew may not retain a bag limit. 1 per person per day, 18 to 27 in total length, open year-round.",
+            "vessel": 4
           }
         },
         {
@@ -2138,7 +2202,8 @@
             "closed": [],
             "open": null,
             "prohibited": false,
-            "notes": "2-fish vessel limit. For-hire captain and crew may not retain a bag limit. 1 per person per day, 18 to 27 in total length, open year-round."
+            "notes": "2-fish vessel limit. For-hire captain and crew may not retain a bag limit. 1 per person per day, 18 to 27 in total length, open year-round.",
+            "vessel": 2
           }
         },
         {
@@ -2156,7 +2221,8 @@
             "closed": [],
             "open": null,
             "prohibited": false,
-            "notes": "2-fish vessel limit. For-hire captain and crew may not retain a bag limit. 1 per person per day, 18 to 27 in total length, open year-round."
+            "notes": "2-fish vessel limit. For-hire captain and crew may not retain a bag limit. 1 per person per day, 18 to 27 in total length, open year-round.",
+            "vessel": 2
           }
         },
         {
@@ -2179,7 +2245,8 @@
             "closed": [],
             "open": null,
             "prohibited": false,
-            "notes": "2-fish vessel limit. For-hire captain and crew may not retain a bag limit. 1 per person per day, 18 to 27 in total length, open year-round."
+            "notes": "2-fish vessel limit. For-hire captain and crew may not retain a bag limit. 1 per person per day, 18 to 27 in total length, open year-round.",
+            "vessel": 2
           }
         },
         {
@@ -2208,7 +2275,8 @@
             "closed": [],
             "open": null,
             "prohibited": false,
-            "notes": "2-fish vessel limit. For-hire captain and crew may not retain a bag limit. 1 per person per day, 18 to 27 in total length, open year-round. This region runs around the Florida Keys to the Monroe/Miami-Dade line."
+            "notes": "2-fish vessel limit. For-hire captain and crew may not retain a bag limit. 1 per person per day, 18 to 27 in total length, open year-round. This region runs around the Florida Keys to the Monroe/Miami-Dade line.",
+            "vessel": 2
           }
         },
         {
@@ -2232,7 +2300,19 @@
             "closed": [],
             "open": null,
             "prohibited": false,
-            "notes": "2-fish vessel limit. For-hire captain and crew may not retain a bag limit. 1 per person per day, 18 to 27 in total length, open year-round. Special rules apply in Biscayne National Park."
+            "notes": "2-fish vessel limit. For-hire captain and crew may not retain a bag limit. 1 per person per day, 18 to 27 in total length, open year-round. Special rules apply in Biscayne National Park.",
+            "vessel": 2
+          },
+          "regsFed": {
+            "minIn": null,
+            "maxIn": null,
+            "bag": 0,
+            "vessel": 0,
+            "closed": [],
+            "open": null,
+            "prohibited": true,
+            "notes": "Federal waters: Atlantic red drum may not be harvested or possessed in the EEZ; release it (50 CFR 697.7(f), eCFR text dated 2026-12-22). In the Gulf EEZ: 50 CFR 622.92(b).",
+            "confidence": "verified"
           }
         },
         {
@@ -2256,7 +2336,19 @@
             "closed": [],
             "open": null,
             "prohibited": true,
-            "notes": "Catch and release only in the Indian River Lagoon region (Lytle Avenue/South Causeway in New Smyrna Beach south to the Martin-Palm Beach county line)."
+            "notes": "Catch and release only in the Indian River Lagoon region (Lytle Avenue/South Causeway in New Smyrna Beach south to the Martin-Palm Beach county line).",
+            "vessel": null
+          },
+          "regsFed": {
+            "minIn": null,
+            "maxIn": null,
+            "bag": 0,
+            "vessel": 0,
+            "closed": [],
+            "open": null,
+            "prohibited": true,
+            "notes": "Federal waters: Atlantic red drum may not be harvested or possessed in the EEZ; release it (50 CFR 697.7(f), eCFR text dated 2026-12-22). In the Gulf EEZ: 50 CFR 622.92(b).",
+            "confidence": "verified"
           }
         },
         {
@@ -2281,7 +2373,1264 @@
             "closed": [],
             "open": null,
             "prohibited": false,
-            "notes": "4-fish vessel limit. For-hire captain and crew may not retain a bag limit. 1 per person per day, 18 to 27 in total length, open year-round."
+            "notes": "4-fish vessel limit. For-hire captain and crew may not retain a bag limit. 1 per person per day, 18 to 27 in total length, open year-round.",
+            "vessel": 4
+          },
+          "regsFed": {
+            "minIn": null,
+            "maxIn": null,
+            "bag": 0,
+            "vessel": 0,
+            "closed": [],
+            "open": null,
+            "prohibited": true,
+            "notes": "Federal waters: Atlantic red drum may not be harvested or possessed in the EEZ; release it (50 CFR 697.7(f), eCFR text dated 2026-12-22). In the Gulf EEZ: 50 CFR 622.92(b).",
+            "confidence": "verified"
+          }
+        }
+      ]
+    },
+    "mahi-mahi": {
+      "source": "https://myfwc.com/fishing/saltwater/recreational/dolphinfish/",
+      "checked": "2026-12-25",
+      "zones": [
+        {
+          "id": "atlantic",
+          "name": "Atlantic coast (Southeast and Northeast Florida)",
+          "description": "Florida Atlantic state waters from the Georgia line to the Miami-Dade/Monroe line. FWC dolphinfish page: Gulf state waters have no minimum size and 10 per person or 60 per vessel; Atlantic state waters have their own limits. The page does not say where the Keys change over, so the Keys use no zone and show Check the rules.",
+          "places": [
+            "biscayne-bay",
+            "fort-lauderdale",
+            "boca-raton",
+            "palm-beach",
+            "jupiter",
+            "stuart",
+            "fort-pierce",
+            "sebastian",
+            "cocoa-beach",
+            "mosquito-lagoon",
+            "ponce-inlet",
+            "daytona",
+            "matanzas",
+            "st-augustine",
+            "mayport",
+            "fernandina"
+          ],
+          "regions": [
+            "se-florida",
+            "ne-florida"
+          ],
+          "regs": {
+            "minIn": 20,
+            "maxIn": null,
+            "bag": 5,
+            "vessel": 30,
+            "closed": [],
+            "open": null,
+            "prohibited": false,
+            "notes": "Atlantic state waters: 20 in fork length, 5 per person (private vessels: 5 per person or 30 per vessel, whichever is less; for-hire trips: 5 per person, and the vessel limit is the number of customers fishing times the bag limit). Captain and crew may not keep a bag limit. Hook and line or spear only. FWC lists no closed season. The FWC page gives state-water rules only: check NOAA for federal waters."
+          },
+          "regsFed": {
+            "minIn": 20,
+            "maxIn": null,
+            "bag": 10,
+            "vessel": 54,
+            "closed": [],
+            "open": null,
+            "prohibited": false,
+            "notes": "Atlantic federal waters off Florida: 20 in fork length, 10 per person, not more than 54 per vessel, whichever is less (a headboat: 10 per paying passenger) (50 CFR 622.275(a) and 622.277(a)(1)(i), eCFR text dated 2026-12-22).",
+            "confidence": "verified"
+          }
+        }
+      ]
+    },
+    "permit": {
+      "source": "https://myfwc.com/fishing/saltwater/recreational/permit/",
+      "checked": "2026-12-25",
+      "zones": [
+        {
+          "id": "special-permit-zone",
+          "name": "Special Permit Zone (the Keys)",
+          "description": "FWC permit page: the Special Permit Zone is the state and adjacent federal waters south of a line due east from Cape Florida (25 deg 40 min N) on the Atlantic side and south of Cape Sable (25 deg 09 min N) on the Gulf side. All the Keys places are inside it.",
+          "places": [
+            "key-largo",
+            "islamorada",
+            "marathon",
+            "big-pine",
+            "key-west"
+          ],
+          "regions": [
+            "keys"
+          ],
+          "regs": {
+            "minIn": 22,
+            "maxIn": null,
+            "bag": 1,
+            "vessel": 2,
+            "closed": [
+              {
+                "from": "04-01",
+                "to": "07-31"
+              }
+            ],
+            "open": null,
+            "prohibited": false,
+            "notes": "Inside the Special Permit Zone: 22 in fork length minimum, 1 per harvester, 2 per vessel, closed April 1 through July 31. Hook and line only in state waters; hook and line or spearing in federal waters. No multiple hooks with natural bait, no snatching."
+          },
+          "regsFed": "same"
+        }
+      ]
+    },
+    "warsaw-grouper": {
+      "source": "https://myfwc.com/fishing/saltwater/recreational/groupers/",
+      "checked": "2026-12-25",
+      "zones": [
+        {
+          "id": "atlantic",
+          "name": "Atlantic coast",
+          "description": "Atlantic state and federal waters from the Georgia line south. FWC groupers page: the Atlantic section includes all state waters of Monroe County.",
+          "places": [
+            "flamingo",
+            "key-largo",
+            "islamorada",
+            "marathon",
+            "big-pine",
+            "key-west",
+            "biscayne-bay",
+            "fort-lauderdale",
+            "boca-raton",
+            "palm-beach",
+            "jupiter",
+            "stuart",
+            "fort-pierce",
+            "sebastian",
+            "cocoa-beach",
+            "mosquito-lagoon",
+            "ponce-inlet",
+            "daytona",
+            "matanzas",
+            "st-augustine",
+            "mayport",
+            "fernandina"
+          ],
+          "regions": [
+            "se-florida",
+            "ne-florida",
+            "keys"
+          ],
+          "regs": {
+            "minIn": null,
+            "maxIn": null,
+            "bag": 1,
+            "vessel": 1,
+            "closed": [],
+            "open": null,
+            "prohibited": false,
+            "notes": "Atlantic state waters (including all state waters of Monroe County): FWC groupers page lists no minimum size, 1 per vessel per day of each species, open year-round. In federal waters (South Atlantic) harvest is prohibited: release it.",
+            "confidence": "verified"
+          },
+          "regsFed": {
+            "minIn": null,
+            "maxIn": null,
+            "bag": 0,
+            "vessel": 0,
+            "closed": [],
+            "open": null,
+            "prohibited": true,
+            "notes": "South Atlantic federal waters: Warsaw grouper may not be harvested or possessed; release it at once with a minimum of harm (50 CFR 622.181(b)(3), eCFR text dated 2026-12-22). The same ban covers state waters on a boat with a federal commercial or charter/headboat snapper-grouper permit.",
+            "confidence": "verified"
+          }
+        }
+      ]
+    },
+    "speckled-hind": {
+      "source": "https://myfwc.com/fishing/saltwater/recreational/groupers/",
+      "checked": "2026-12-25",
+      "zones": [
+        {
+          "id": "atlantic",
+          "name": "Atlantic coast",
+          "description": "Atlantic state and federal waters from the Georgia line south. FWC groupers page: the Atlantic section includes all state waters of Monroe County.",
+          "places": [
+            "flamingo",
+            "key-largo",
+            "islamorada",
+            "marathon",
+            "big-pine",
+            "key-west",
+            "biscayne-bay",
+            "fort-lauderdale",
+            "boca-raton",
+            "palm-beach",
+            "jupiter",
+            "stuart",
+            "fort-pierce",
+            "sebastian",
+            "cocoa-beach",
+            "mosquito-lagoon",
+            "ponce-inlet",
+            "daytona",
+            "matanzas",
+            "st-augustine",
+            "mayport",
+            "fernandina"
+          ],
+          "regions": [
+            "se-florida",
+            "ne-florida",
+            "keys"
+          ],
+          "regs": {
+            "minIn": null,
+            "maxIn": null,
+            "bag": 1,
+            "vessel": 1,
+            "closed": [],
+            "open": null,
+            "prohibited": false,
+            "notes": "Atlantic state waters (including all state waters of Monroe County): FWC groupers page lists no minimum size, 1 per vessel per day of each species, open year-round. In federal waters (South Atlantic) harvest is prohibited: release it.",
+            "confidence": "verified"
+          },
+          "regsFed": {
+            "minIn": null,
+            "maxIn": null,
+            "bag": 0,
+            "vessel": 0,
+            "closed": [],
+            "open": null,
+            "prohibited": true,
+            "notes": "South Atlantic federal waters: Speckled hind may not be harvested or possessed; release it at once with a minimum of harm (50 CFR 622.181(b)(3), eCFR text dated 2026-12-22). The same ban covers state waters on a boat with a federal commercial or charter/headboat snapper-grouper permit.",
+            "confidence": "verified"
+          }
+        }
+      ]
+    },
+    "snowy-grouper": {
+      "source": "https://myfwc.com/fishing/saltwater/recreational/groupers/",
+      "checked": "2026-12-25",
+      "zones": [
+        {
+          "id": "atlantic",
+          "name": "Atlantic coast",
+          "description": "Atlantic state and federal waters from the Georgia line south. FWC groupers page: the Atlantic section includes all state waters of Monroe County.",
+          "places": [
+            "flamingo",
+            "key-largo",
+            "islamorada",
+            "marathon",
+            "big-pine",
+            "key-west",
+            "biscayne-bay",
+            "fort-lauderdale",
+            "boca-raton",
+            "palm-beach",
+            "jupiter",
+            "stuart",
+            "fort-pierce",
+            "sebastian",
+            "cocoa-beach",
+            "mosquito-lagoon",
+            "ponce-inlet",
+            "daytona",
+            "matanzas",
+            "st-augustine",
+            "mayport",
+            "fernandina"
+          ],
+          "regions": [
+            "se-florida",
+            "ne-florida",
+            "keys"
+          ],
+          "regs": {
+            "minIn": null,
+            "maxIn": null,
+            "bag": 1,
+            "vessel": 1,
+            "closed": [],
+            "open": [
+              {
+                "from": "2026-05-01",
+                "to": "2026-06-06"
+              }
+            ],
+            "prohibited": false,
+            "notes": "Atlantic state and federal waters, including all state waters of Monroe County: no minimum size, 1 fish per vessel per day within the 3-grouper aggregate. FWC lists the 2026 season as May 1 to June 6; no 2027 dates are listed yet, so the app reads this year's window only.",
+            "confidence": "verified"
+          },
+          "regsFed": {
+            "minIn": null,
+            "maxIn": null,
+            "bag": 1,
+            "vessel": 1,
+            "closed": [
+              {
+                "from": "01-01",
+                "to": "04-30"
+              },
+              {
+                "from": "07-01",
+                "to": "12-31"
+              }
+            ],
+            "open": null,
+            "prohibited": false,
+            "notes": "South Atlantic federal waters: the recreational sector is closed Jan. 1 to April 30 and July 1 to Dec. 31 (50 CFR 622.183(b)(8), eCFR text dated 2026-12-22); 1 fish per vessel per day within the 3-fish grouper and tilefish aggregate (622.187(b)(2)(ii)). FWC lists the 2026 season as May 1 to June 6: check the dates each year.",
+            "confidence": "verified"
+          }
+        }
+      ]
+    },
+    "blueline-tilefish": {
+      "source": "https://myfwc.com/fishing/saltwater/recreational/tilefish/",
+      "checked": "2026-12-26",
+      "zones": [
+        {
+          "id": "atlantic",
+          "name": "Atlantic coast",
+          "description": "Atlantic state and federal waters from the Georgia line south, and all state waters of Monroe County. FWC Rule 68B-14.0036(7)(b): \"no recreational harvester shall harvest in or from state waters of the Atlantic Ocean and all waters of Monroe County ... more than two blueline tilefish per person per day\". Flamingo and the Dry Tortugas stay on Check the rules because the federal Gulf rule there differs.",
+          "places": [
+            "biscayne-bay",
+            "fort-lauderdale",
+            "boca-raton",
+            "palm-beach",
+            "jupiter",
+            "stuart",
+            "fort-pierce",
+            "sebastian",
+            "cocoa-beach",
+            "mosquito-lagoon",
+            "ponce-inlet",
+            "daytona",
+            "matanzas",
+            "st-augustine",
+            "mayport",
+            "fernandina",
+            "key-largo",
+            "islamorada",
+            "marathon",
+            "big-pine",
+            "key-west"
+          ],
+          "regions": [
+            "se-florida",
+            "ne-florida"
+          ],
+          "regs": {
+            "minIn": null,
+            "maxIn": null,
+            "bag": 2,
+            "vessel": null,
+            "closed": [
+              {
+                "from": "01-01",
+                "to": "04-30"
+              },
+              {
+                "from": "09-01",
+                "to": "12-31"
+              }
+            ],
+            "open": null,
+            "prohibited": false,
+            "notes": "Atlantic state and federal waters: no minimum size, 2 per person within the 3-fish grouper and tilefish aggregate, open May 1 to Aug. 31 and closed the rest of the year (FWC tilefish page; 50 CFR 622.183(b)(7) and 622.187(b)(2)(iv), eCFR text dated 2026-12-22). For-hire captain and crew may not keep any.",
+            "confidence": "verified"
+          },
+          "regsFed": "same"
+        }
+      ]
+    },
+    "golden-tilefish": {
+      "source": "https://myfwc.com/fishing/saltwater/recreational/tilefish/",
+      "checked": "2026-12-26",
+      "zones": [
+        {
+          "id": "atlantic",
+          "name": "Atlantic coast",
+          "description": "Atlantic state and federal waters from the Georgia line south, including the Florida Keys places on the Atlantic side. FWC Rule 68B-14.002(1) defines the Atlantic Ocean as the water south and east of a line from the Dry Tortugas along 24 35 N to US 1, which puts the Keys places here on the Atlantic side. Flamingo and the Dry Tortugas stay on Check the rules (Gulf side, and the federal rule differs there).",
+          "places": [
+            "biscayne-bay",
+            "fort-lauderdale",
+            "boca-raton",
+            "palm-beach",
+            "jupiter",
+            "stuart",
+            "fort-pierce",
+            "sebastian",
+            "cocoa-beach",
+            "mosquito-lagoon",
+            "ponce-inlet",
+            "daytona",
+            "matanzas",
+            "st-augustine",
+            "mayport",
+            "fernandina",
+            "key-largo",
+            "islamorada",
+            "marathon",
+            "big-pine",
+            "key-west"
+          ],
+          "regions": [
+            "se-florida",
+            "ne-florida"
+          ],
+          "regs": {
+            "minIn": null,
+            "maxIn": null,
+            "bag": 1,
+            "vessel": null,
+            "closed": [],
+            "open": null,
+            "prohibited": false,
+            "notes": "Atlantic state waters: no minimum size, 1 per person within the 3-fish grouper and tilefish aggregate, open year-round (FWC tilefish page).",
+            "confidence": "verified"
+          },
+          "regsFed": {
+            "minIn": null,
+            "maxIn": null,
+            "bag": 1,
+            "vessel": null,
+            "closed": [],
+            "open": [
+              {
+                "from": "2026-01-01",
+                "to": "2026-03-26"
+              }
+            ],
+            "prohibited": false,
+            "notes": "Atlantic federal waters: no minimum size, 1 per person within the 3-fish grouper and tilefish aggregate (50 CFR 622.187(b)(2)(iii)). FWC lists the 2026 federal season as closed March 27 to Dec. 31, 2026; no 2027 dates are listed yet, so the app reads this year's window only.",
+            "confidence": "verified"
+          }
+        }
+      ]
+    },
+    "red-porgy": {
+      "source": "https://myfwc.com/fishing/saltwater/recreational/red-porgy/",
+      "checked": "2026-12-26",
+      "zones": [
+        {
+          "id": "atlantic",
+          "name": "Atlantic coast",
+          "description": "Atlantic state and federal waters from the Georgia line south, including the Florida Keys places on the Atlantic side. FWC Rule 68B-14.002(1) defines the Atlantic Ocean as the water south and east of a line from the Dry Tortugas along 24 35 N to US 1, which puts the Keys places here on the Atlantic side. Flamingo and the Dry Tortugas stay on Check the rules (Gulf side, and the federal rule differs there).",
+          "places": [
+            "biscayne-bay",
+            "fort-lauderdale",
+            "boca-raton",
+            "palm-beach",
+            "jupiter",
+            "stuart",
+            "fort-pierce",
+            "sebastian",
+            "cocoa-beach",
+            "mosquito-lagoon",
+            "ponce-inlet",
+            "daytona",
+            "matanzas",
+            "st-augustine",
+            "mayport",
+            "fernandina",
+            "key-largo",
+            "islamorada",
+            "marathon",
+            "big-pine",
+            "key-west"
+          ],
+          "regions": [
+            "se-florida",
+            "ne-florida"
+          ],
+          "regs": {
+            "minIn": 14,
+            "maxIn": null,
+            "bag": 1,
+            "vessel": null,
+            "closed": [
+              {
+                "from": "01-01",
+                "to": "04-30"
+              },
+              {
+                "from": "07-01",
+                "to": "12-31"
+              }
+            ],
+            "open": null,
+            "prohibited": false,
+            "notes": "Atlantic state and federal waters: 14 in total length, 1 per person per day, open May and June only (FWC red porgy page; 50 CFR 622.183(b)(9), 622.185(c)(4) and 622.187(b)(6), eCFR text dated 2026-12-22).",
+            "confidence": "verified"
+          },
+          "regsFed": "same"
+        }
+      ]
+    },
+    "cubera-snapper": {
+      "source": "https://myfwc.com/fishing/saltwater/recreational/snappers/",
+      "checked": "2026-12-25",
+      "zones": [
+        {
+          "id": "atlantic",
+          "name": "Atlantic coast",
+          "description": "Atlantic coast and the Florida Keys. FWC Rules 68B-14.0035(7)(a) and 68B-14.0036(1)(f) give one state rule for all state waters (12 in, 10 per person within the 10-fish snapper aggregate, no more than 2 over 30 in), and the FWC snapper page lists the same figures for the Gulf and Atlantic lists.",
+          "places": [
+            "biscayne-bay",
+            "fort-lauderdale",
+            "boca-raton",
+            "palm-beach",
+            "jupiter",
+            "stuart",
+            "fort-pierce",
+            "sebastian",
+            "cocoa-beach",
+            "mosquito-lagoon",
+            "ponce-inlet",
+            "daytona",
+            "matanzas",
+            "st-augustine",
+            "mayport",
+            "fernandina"
+          ],
+          "regions": [
+            "se-florida",
+            "ne-florida",
+            "keys"
+          ],
+          "regs": {
+            "minIn": 12,
+            "maxIn": null,
+            "bag": 10,
+            "vessel": null,
+            "closed": [],
+            "open": null,
+            "prohibited": false,
+            "notes": "Atlantic state and federal waters: 12 in total length, 10 per person within the 10-fish snapper aggregate, open year-round. No more than 2 cubera snapper 30 in or longer per harvester or vessel per day (they are outside the aggregate) (FWC snapper page; 50 CFR 622.181(c)(1) and 622.185(a)(3), eCFR text dated 2026-12-22).",
+            "confidence": "verified"
+          },
+          "regsFed": "same"
+        }
+      ]
+    },
+    "wahoo": {
+      "source": "https://myfwc.com/fishing/saltwater/recreational/wahoo/",
+      "checked": "2026-12-26",
+      "zones": [
+        {
+          "id": "atlantic",
+          "name": "Atlantic coast",
+          "description": "Atlantic state and federal waters from the Georgia line south. FWC wahoo page gives one state rule for the whole coast.",
+          "places": [
+            "flamingo",
+            "key-largo",
+            "islamorada",
+            "marathon",
+            "big-pine",
+            "key-west",
+            "biscayne-bay",
+            "fort-lauderdale",
+            "boca-raton",
+            "palm-beach",
+            "jupiter",
+            "stuart",
+            "fort-pierce",
+            "sebastian",
+            "cocoa-beach",
+            "mosquito-lagoon",
+            "ponce-inlet",
+            "daytona",
+            "matanzas",
+            "st-augustine",
+            "mayport",
+            "fernandina"
+          ],
+          "regions": [
+            "se-florida",
+            "ne-florida",
+            "keys"
+          ],
+          "regs": {
+            "minIn": null,
+            "maxIn": null,
+            "bag": 2,
+            "vessel": null,
+            "closed": [],
+            "open": null,
+            "prohibited": false,
+            "notes": "Atlantic state waters: no minimum size, 2 per person per day, open year-round (FWC wahoo page).",
+            "confidence": "verified"
+          },
+          "regsFed": {
+            "minIn": null,
+            "maxIn": null,
+            "bag": 2,
+            "vessel": null,
+            "closed": [],
+            "open": null,
+            "prohibited": false,
+            "notes": "Atlantic federal waters: no minimum size in the federal rule, 2 per person (50 CFR 622.277(a)(2)(i), eCFR text dated 2026-12-22).",
+            "confidence": "verified"
+          }
+        }
+      ]
+    },
+    "almaco-jack": {
+      "source": "https://myfwc.com/fishing/saltwater/recreational/amberjack/",
+      "checked": "2026-12-26",
+      "zones": [
+        {
+          "id": "atlantic",
+          "name": "Atlantic coast",
+          "description": "Atlantic state and federal waters from the Georgia line south. FWC amberjack page treats almaco jack as an unregulated species in state waters.",
+          "places": [
+            "flamingo",
+            "key-largo",
+            "islamorada",
+            "marathon",
+            "big-pine",
+            "key-west",
+            "biscayne-bay",
+            "fort-lauderdale",
+            "boca-raton",
+            "palm-beach",
+            "jupiter",
+            "stuart",
+            "fort-pierce",
+            "sebastian",
+            "cocoa-beach",
+            "mosquito-lagoon",
+            "ponce-inlet",
+            "daytona",
+            "matanzas",
+            "st-augustine",
+            "mayport",
+            "fernandina"
+          ],
+          "regions": [
+            "se-florida",
+            "ne-florida",
+            "keys"
+          ],
+          "regs": {
+            "minIn": null,
+            "maxIn": null,
+            "bag": 2,
+            "vessel": null,
+            "closed": [],
+            "open": null,
+            "prohibited": false,
+            "notes": "Atlantic state waters: FWC lists almaco jack as an unregulated species, so the default limit applies: 2 fish or 100 lb per person per day, whichever is more.",
+            "confidence": "verified"
+          },
+          "regsFed": {
+            "minIn": null,
+            "maxIn": null,
+            "bag": 10,
+            "vessel": null,
+            "closed": [],
+            "open": null,
+            "prohibited": false,
+            "notes": "Atlantic federal waters: almaco jack is part of the 20-fish South Atlantic snapper-grouper aggregate, no more than 10 of any one species; no federal size limit for recreational anglers (50 CFR 622.187(b)(8), eCFR text dated 2026-12-22).",
+            "confidence": "verified"
+          }
+        }
+      ]
+    },
+    "lesser-amberjack": {
+      "source": "https://myfwc.com/fishing/saltwater/recreational/amberjack/",
+      "checked": "2026-12-26",
+      "zones": [
+        {
+          "id": "atlantic",
+          "name": "Atlantic coast",
+          "description": "Atlantic state and federal waters from the Georgia line south. FWC amberjack page gives one state-waters rule for the Atlantic and the Gulf.",
+          "places": [
+            "flamingo",
+            "key-largo",
+            "islamorada",
+            "marathon",
+            "big-pine",
+            "key-west",
+            "biscayne-bay",
+            "fort-lauderdale",
+            "boca-raton",
+            "palm-beach",
+            "jupiter",
+            "stuart",
+            "fort-pierce",
+            "sebastian",
+            "cocoa-beach",
+            "mosquito-lagoon",
+            "ponce-inlet",
+            "daytona",
+            "matanzas",
+            "st-augustine",
+            "mayport",
+            "fernandina"
+          ],
+          "regions": [
+            "se-florida",
+            "ne-florida",
+            "keys"
+          ],
+          "regs": {
+            "minIn": 14,
+            "maxIn": 22,
+            "bag": 5,
+            "vessel": null,
+            "closed": [],
+            "open": null,
+            "prohibited": false,
+            "notes": "Atlantic state waters: not less than 14 in or more than 22 in fork length, 5 per person in aggregate with the other species of the pair (FWC amberjack page).",
+            "confidence": "verified"
+          },
+          "regsFed": {
+            "minIn": null,
+            "maxIn": null,
+            "bag": 10,
+            "vessel": null,
+            "closed": [],
+            "open": null,
+            "prohibited": false,
+            "notes": "Atlantic federal waters: lesser amberjack is part of the 20-fish South Atlantic snapper-grouper aggregate, no more than 10 of any one species; no federal size limit for recreational anglers (50 CFR 622.187(b)(8), eCFR text dated 2026-12-22).",
+            "confidence": "verified"
+          }
+        }
+      ]
+    },
+    "banded-rudderfish": {
+      "source": "https://myfwc.com/fishing/saltwater/recreational/amberjack/",
+      "checked": "2026-12-26",
+      "zones": [
+        {
+          "id": "atlantic",
+          "name": "Atlantic coast",
+          "description": "Atlantic state and federal waters from the Georgia line south. FWC amberjack page gives one state-waters rule for the Atlantic and the Gulf.",
+          "places": [
+            "flamingo",
+            "key-largo",
+            "islamorada",
+            "marathon",
+            "big-pine",
+            "key-west",
+            "biscayne-bay",
+            "fort-lauderdale",
+            "boca-raton",
+            "palm-beach",
+            "jupiter",
+            "stuart",
+            "fort-pierce",
+            "sebastian",
+            "cocoa-beach",
+            "mosquito-lagoon",
+            "ponce-inlet",
+            "daytona",
+            "matanzas",
+            "st-augustine",
+            "mayport",
+            "fernandina"
+          ],
+          "regions": [
+            "se-florida",
+            "ne-florida",
+            "keys"
+          ],
+          "regs": {
+            "minIn": 14,
+            "maxIn": 22,
+            "bag": 5,
+            "vessel": null,
+            "closed": [],
+            "open": null,
+            "prohibited": false,
+            "notes": "Atlantic state waters: not less than 14 in or more than 22 in fork length, 5 per person in aggregate with the other species of the pair (FWC amberjack page).",
+            "confidence": "verified"
+          },
+          "regsFed": {
+            "minIn": null,
+            "maxIn": null,
+            "bag": 10,
+            "vessel": null,
+            "closed": [],
+            "open": null,
+            "prohibited": false,
+            "notes": "Atlantic federal waters: banded rudderfish is part of the 20-fish South Atlantic snapper-grouper aggregate, no more than 10 of any one species; no federal size limit for recreational anglers (50 CFR 622.187(b)(8), eCFR text dated 2026-12-22).",
+            "confidence": "verified"
+          }
+        }
+      ]
+    },
+    "bluefish": {
+      "source": "https://myfwc.com/fishing/saltwater/recreational/bluefish/",
+      "checked": "2026-12-26",
+      "zones": [
+        {
+          "id": "atlantic",
+          "name": "Atlantic coast",
+          "description": "Atlantic state and federal waters from the Georgia line south. FWC bluefish page: the Atlantic bag limit is given for Nassau through Miami-Dade counties; Monroe County is named only for the Gulf, so the Keys stay on Check the rules.",
+          "places": [
+            "biscayne-bay",
+            "fort-lauderdale",
+            "boca-raton",
+            "palm-beach",
+            "jupiter",
+            "stuart",
+            "fort-pierce",
+            "sebastian",
+            "cocoa-beach",
+            "mosquito-lagoon",
+            "ponce-inlet",
+            "daytona",
+            "matanzas",
+            "st-augustine",
+            "mayport",
+            "fernandina"
+          ],
+          "regions": [
+            "se-florida",
+            "ne-florida"
+          ],
+          "regs": {
+            "minIn": 12,
+            "maxIn": null,
+            "bag": 3,
+            "vessel": null,
+            "closed": [],
+            "open": null,
+            "prohibited": false,
+            "notes": "Atlantic state waters (Nassau through Miami-Dade counties): 12 in fork length, 3 per person.",
+            "confidence": "verified"
+          },
+          "regsFed": {
+            "minIn": null,
+            "maxIn": null,
+            "bag": 3,
+            "vessel": null,
+            "closed": [],
+            "open": null,
+            "prohibited": false,
+            "notes": "Atlantic federal waters (Mid-Atlantic Council rule, as FWC lists it): no size limit, 3 per person on a private boat and 5 per person on a for-hire vessel; a for-hire vessel needs a federal bluefish charter permit.",
+            "confidence": "verified"
+          }
+        },
+        {
+          "id": "gulf",
+          "name": "Florida Keys (Gulf rule)",
+          "description": "FWC bluefish page: \"Gulf state and federal waters: Minimum Size Limit: 12\" fork length, Daily Bag Limit: 10 per harvester (includes Monroe County)\". The Atlantic bluefish rule runs from Nassau through Miami-Dade County only, so the Keys use the Gulf figures.",
+          "places": [
+            "key-largo",
+            "islamorada",
+            "marathon",
+            "big-pine",
+            "key-west",
+            "flamingo",
+            "tortugas"
+          ],
+          "regions": [
+            "keys"
+          ],
+          "regs": {
+            "minIn": 12,
+            "maxIn": null,
+            "bag": 10,
+            "vessel": null,
+            "closed": [],
+            "open": null,
+            "prohibited": false,
+            "notes": "Monroe County (the Florida Keys): 12 in fork length, 10 per harvester, open year-round; the Gulf rule applies in the Keys (FWC bluefish page).",
+            "confidence": "verified"
+          },
+          "regsFed": "same"
+        }
+      ]
+    },
+    "great-barracuda": {
+      "source": "https://myfwc.com/fishing/saltwater/recreational/barracuda/",
+      "checked": "2026-12-24",
+      "zones": [
+        {
+          "id": "slot-collier",
+          "name": "Collier County",
+          "description": "FWC barracuda page: the slot covers all waters off Collier, Monroe, Miami-Dade, Broward, Palm Beach and Martin counties.",
+          "places": [
+            "naples",
+            "marco-island",
+            "everglades-city",
+            "npl25"
+          ],
+          "regions": [],
+          "regs": {
+            "minIn": 15,
+            "maxIn": 36,
+            "bag": 2,
+            "vessel": 6,
+            "closed": [],
+            "open": null,
+            "prohibited": false,
+            "notes": "Collier through Martin counties: slot 15 to 36 in fork length, 2 fish per person and 6 per vessel per day, open all year. One fish over 36 in allowed per person or per vessel per day, as the FWC page puts it: count one for the whole boat."
+          }
+        },
+        {
+          "id": "slot-monroe",
+          "name": "Monroe County (the Keys and Flamingo)",
+          "description": "FWC barracuda page: the slot covers all waters off Collier, Monroe, Miami-Dade, Broward, Palm Beach and Martin counties.",
+          "places": [
+            "flamingo",
+            "key-largo",
+            "islamorada",
+            "marathon",
+            "big-pine",
+            "key-west",
+            "kw10",
+            "mar10",
+            "isl10",
+            "tortugas"
+          ],
+          "regions": [],
+          "regs": {
+            "minIn": 15,
+            "maxIn": 36,
+            "bag": 2,
+            "vessel": 6,
+            "closed": [],
+            "open": null,
+            "prohibited": false,
+            "notes": "Collier through Martin counties: slot 15 to 36 in fork length, 2 fish per person and 6 per vessel per day, open all year. One fish over 36 in allowed per person or per vessel per day, as the FWC page puts it: count one for the whole boat."
+          }
+        },
+        {
+          "id": "slot-southeast",
+          "name": "Miami-Dade through Martin counties",
+          "description": "FWC barracuda page: the slot covers all waters off Collier, Monroe, Miami-Dade, Broward, Palm Beach and Martin counties.",
+          "places": [
+            "biscayne-bay",
+            "fort-lauderdale",
+            "boca-raton",
+            "palm-beach",
+            "jupiter",
+            "stuart",
+            "mia10",
+            "pb10"
+          ],
+          "regions": [],
+          "regs": {
+            "minIn": 15,
+            "maxIn": 36,
+            "bag": 2,
+            "vessel": 6,
+            "closed": [],
+            "open": null,
+            "prohibited": false,
+            "notes": "Collier through Martin counties: slot 15 to 36 in fork length, 2 fish per person and 6 per vessel per day, open all year. One fish over 36 in allowed per person or per vessel per day, as the FWC page puts it: count one for the whole boat."
+          }
+        }
+      ]
+    },
+    "bar-jack": {
+      "source": "https://myfwc.com/fishing/saltwater/recreational/unregulated/",
+      "checked": "2026-12-24",
+      "zones": [
+        {
+          "id": "atlantic",
+          "name": "Atlantic coast",
+          "description": "Atlantic coast and the Florida Keys places on the Atlantic side. The state figure is not confirmed; the federal rule is from 50 CFR 622.187(b)(8).",
+          "places": [
+            "biscayne-bay",
+            "fort-lauderdale",
+            "boca-raton",
+            "palm-beach",
+            "jupiter",
+            "stuart",
+            "fort-pierce",
+            "sebastian",
+            "cocoa-beach",
+            "mosquito-lagoon",
+            "ponce-inlet",
+            "daytona",
+            "matanzas",
+            "st-augustine",
+            "mayport",
+            "fernandina",
+            "key-largo",
+            "islamorada",
+            "marathon",
+            "big-pine",
+            "key-west"
+          ],
+          "regions": [
+            "se-florida",
+            "ne-florida"
+          ],
+          "regs": {
+            "minIn": null,
+            "maxIn": null,
+            "bag": null,
+            "vessel": null,
+            "closed": [],
+            "open": null,
+            "prohibited": false,
+            "notes": "Atlantic state waters: not confirmed (see the Gulf row: the fish is on no FWC page); the app keeps Check the rules for the state figure.",
+            "confidence": "unverified"
+          },
+          "regsFed": {
+            "minIn": null,
+            "maxIn": null,
+            "bag": 20,
+            "vessel": null,
+            "closed": [],
+            "open": null,
+            "prohibited": false,
+            "confidence": "verified",
+            "notes": "Atlantic federal waters: bar jack is part of the 20-fish South Atlantic snapper-grouper aggregate, no more than 10 of any one of these species; no federal size limit for recreational anglers (50 CFR 622.187(b)(8) and 622.185, eCFR text dated 2026-12-22). FWC's state-waters rule for this fish is not confirmed."
+          }
+        }
+      ]
+    },
+    "knobbed-porgy": {
+      "source": "https://myfwc.com/fishing/saltwater/recreational/unregulated/",
+      "checked": "2026-12-24",
+      "zones": [
+        {
+          "id": "atlantic",
+          "name": "Atlantic coast",
+          "description": "Atlantic coast and the Florida Keys places on the Atlantic side. The state figure is not confirmed; the federal rule is from 50 CFR 622.187(b)(8).",
+          "places": [
+            "biscayne-bay",
+            "fort-lauderdale",
+            "boca-raton",
+            "palm-beach",
+            "jupiter",
+            "stuart",
+            "fort-pierce",
+            "sebastian",
+            "cocoa-beach",
+            "mosquito-lagoon",
+            "ponce-inlet",
+            "daytona",
+            "matanzas",
+            "st-augustine",
+            "mayport",
+            "fernandina",
+            "key-largo",
+            "islamorada",
+            "marathon",
+            "big-pine",
+            "key-west"
+          ],
+          "regions": [
+            "se-florida",
+            "ne-florida"
+          ],
+          "regs": {
+            "minIn": null,
+            "maxIn": null,
+            "bag": null,
+            "vessel": null,
+            "closed": [],
+            "open": null,
+            "prohibited": false,
+            "notes": "Atlantic state waters: not confirmed (see the Gulf row: the fish is on no FWC page); the app keeps Check the rules for the state figure.",
+            "confidence": "unverified"
+          },
+          "regsFed": {
+            "minIn": null,
+            "maxIn": null,
+            "bag": 20,
+            "vessel": null,
+            "closed": [],
+            "open": null,
+            "prohibited": false,
+            "confidence": "verified",
+            "notes": "Atlantic federal waters: knobbed porgy is part of the 20-fish South Atlantic snapper-grouper aggregate, no more than 10 of any one of these species; no federal size limit for recreational anglers (50 CFR 622.187(b)(8) and 622.185, eCFR text dated 2026-12-22). FWC's state-waters rule for this fish is not confirmed."
+          }
+        }
+      ]
+    },
+    "whitebone-porgy": {
+      "source": "https://myfwc.com/fishing/saltwater/recreational/unregulated/",
+      "checked": "2026-12-24",
+      "zones": [
+        {
+          "id": "atlantic",
+          "name": "Atlantic coast",
+          "description": "Atlantic coast and the Florida Keys places on the Atlantic side. The state figure is not confirmed; the federal rule is from 50 CFR 622.187(b)(8).",
+          "places": [
+            "biscayne-bay",
+            "fort-lauderdale",
+            "boca-raton",
+            "palm-beach",
+            "jupiter",
+            "stuart",
+            "fort-pierce",
+            "sebastian",
+            "cocoa-beach",
+            "mosquito-lagoon",
+            "ponce-inlet",
+            "daytona",
+            "matanzas",
+            "st-augustine",
+            "mayport",
+            "fernandina",
+            "key-largo",
+            "islamorada",
+            "marathon",
+            "big-pine",
+            "key-west"
+          ],
+          "regions": [
+            "se-florida",
+            "ne-florida"
+          ],
+          "regs": {
+            "minIn": null,
+            "maxIn": null,
+            "bag": null,
+            "vessel": null,
+            "closed": [],
+            "open": null,
+            "prohibited": false,
+            "notes": "Atlantic state waters: not confirmed (see the Gulf row: the fish is on no FWC page); the app keeps Check the rules for the state figure.",
+            "confidence": "unverified"
+          },
+          "regsFed": {
+            "minIn": null,
+            "maxIn": null,
+            "bag": 20,
+            "vessel": null,
+            "closed": [],
+            "open": null,
+            "prohibited": false,
+            "confidence": "verified",
+            "notes": "Atlantic federal waters: whitebone porgy is part of the 20-fish South Atlantic snapper-grouper aggregate, no more than 10 of any one of these species; no federal size limit for recreational anglers (50 CFR 622.187(b)(8) and 622.185, eCFR text dated 2026-12-22). FWC's state-waters rule for this fish is not confirmed."
+          }
+        }
+      ]
+    },
+    "atlantic-croaker": {
+      "source": "https://myfwc.com/fishing/saltwater/recreational/spot-croaker/",
+      "checked": "2026-12-24",
+      "zones": [
+        {
+          "id": "atlantic",
+          "name": "Atlantic coast",
+          "description": "Atlantic state waters from Nassau through Miami-Dade County, excluding Monroe County.",
+          "places": [
+            "biscayne-bay",
+            "fort-lauderdale",
+            "boca-raton",
+            "palm-beach",
+            "jupiter",
+            "stuart",
+            "fort-pierce",
+            "sebastian",
+            "cocoa-beach",
+            "mosquito-lagoon",
+            "ponce-inlet",
+            "daytona",
+            "matanzas",
+            "st-augustine",
+            "mayport",
+            "fernandina"
+          ],
+          "regions": [
+            "se-florida",
+            "ne-florida"
+          ],
+          "regs": {
+            "minIn": null,
+            "maxIn": null,
+            "bag": 50,
+            "vessel": null,
+            "closed": [],
+            "open": null,
+            "prohibited": false,
+            "notes": "Atlantic state waters, Nassau through Miami-Dade counties (excluding Monroe County): no minimum size, 50 per person per species per day, open year-round (FWC spot and croaker page: \"Effective since Dec. 1, 2021: 50 per person/per species\").",
+            "confidence": "verified"
+          }
+        },
+        {
+          "id": "gulf",
+          "name": "Florida Keys (Gulf rule)",
+          "description": "The FWC page puts Monroe County with the Gulf rule: 100 pounds per person.",
+          "places": [
+            "key-largo",
+            "islamorada",
+            "marathon",
+            "big-pine",
+            "key-west",
+            "flamingo",
+            "tortugas"
+          ],
+          "regions": [
+            "keys"
+          ],
+          "regs": {
+            "minIn": null,
+            "maxIn": null,
+            "bag": null,
+            "vessel": null,
+            "closed": [],
+            "open": null,
+            "prohibited": false,
+            "notes": "Monroe County (the Florida Keys): no minimum size, 100 pounds per person per day, open year-round; the Gulf rule applies (FWC spot and croaker page: \"Gulf State Waters (Includes Monroe County)\").",
+            "confidence": "verified"
+          }
+        }
+      ]
+    },
+    "sand-seatrout": {
+      "source": "https://myfwc.com/fishing/saltwater/recreational/weakfish/",
+      "checked": "2026-12-24",
+      "zones": [
+        {
+          "id": "weakfish-zone",
+          "name": "Weakfish Management Zone (Nassau County)",
+          "description": "State waters from the Florida-Georgia line to the southernmost tip of Amelia Island and the inland waters of Nassau County.",
+          "places": [
+            "fernandina"
+          ],
+          "regions": [],
+          "regs": {
+            "minIn": 12,
+            "maxIn": null,
+            "bag": 1,
+            "vessel": null,
+            "closed": [],
+            "open": null,
+            "prohibited": false,
+            "measure": "total length",
+            "notes": "Weakfish Management Zone (Nassau County, Amelia Island): 12 in total length minimum, 1 fish per person per day. FWC weakfish page: \"Regulations include weakfish-like fish such as sand seatrout and hybrids of the two.\"",
+            "confidence": "verified"
+          }
+        }
+      ]
+    },
+    "southern-puffer": {
+      "source": "https://myfwc.com/fishing/saltwater/recreational/puffer/",
+      "checked": "2026-12-24",
+      "zones": [
+        {
+          "id": "puffer-prohibited",
+          "name": "Volusia, Brevard, Indian River, St. Lucie and Martin counties",
+          "description": "FAC 68B-3.007: in the waters of these five counties the taking of puffers, genus Sphoeroides, is prohibited.",
+          "places": [
+            "ponce-inlet",
+            "daytona",
+            "mosquito-lagoon",
+            "cocoa-beach",
+            "sebastian",
+            "fort-pierce",
+            "stuart"
+          ],
+          "regions": [],
+          "regs": {
+            "minIn": null,
+            "maxIn": null,
+            "bag": 0,
+            "vessel": 0,
+            "closed": [],
+            "open": null,
+            "prohibited": true,
+            "notes": "Do not keep it: FAC 68B-3.007 (\"In the waters of Volusia, Brevard, Indian River, St. Lucie, and Martin Counties, the taking of fish commonly known as puffers, Genus Sphoeroides, is prohibited\"). Puffers can carry saxitoxin: do not eat them.",
+            "confidence": "verified"
           }
         }
       ]
@@ -2382,7 +3731,7 @@
           "toxinAdvisory": null,
           "notes": [],
           "source": "https://myfwc.com/fishing/saltwater/recreational/shrimp/",
-          "checked": "2026-12-18"
+          "checked": "2026-11-17"
         },
         {
           "id": "northeast",
@@ -2400,7 +3749,7 @@
             "Several northeast rivers and creeks are closed to shrimping all year. Contact FWC law enforcement for local limits."
           ],
           "source": "https://myfwc.com/fishing/saltwater/recreational/shrimp/",
-          "checked": "2026-12-18"
+          "checked": "2026-11-17"
         },
         {
           "id": "apalachicola",
@@ -2423,7 +3772,7 @@
             "All of Apalachicola Bay and St. Vincent Sound: no harvest from sunrise to sunset, July 15 to September 14."
           ],
           "source": "https://myfwc.com/fishing/saltwater/recreational/shrimp/",
-          "checked": "2026-12-18"
+          "checked": "2026-11-17"
         },
         {
           "id": "big-bend",
@@ -2518,7 +3867,7 @@
           "toxinAdvisory": null,
           "notes": [],
           "source": "https://myfwc.com/fishing/saltwater/recreational/bay-scallops/",
-          "checked": "2026-12-18"
+          "checked": "2026-11-17"
         },
         {
           "id": "franklin-taylor",
@@ -2536,7 +3885,7 @@
           "toxinAdvisory": null,
           "notes": [],
           "source": "https://myfwc.com/fishing/saltwater/recreational/bay-scallops/",
-          "checked": "2026-12-18"
+          "checked": "2026-11-17"
         },
         {
           "id": "fenholloway-suwannee",
@@ -2556,7 +3905,7 @@
             "Lower limit June 15 to 30: 1 gallon whole or 1 cup shucked per person, 5 gallons or 2 pints per vessel."
           ],
           "source": "https://myfwc.com/fishing/saltwater/recreational/bay-scallops/",
-          "checked": "2026-12-18"
+          "checked": "2026-11-17"
         },
         {
           "id": "levy-citrus-hernando",
@@ -2574,7 +3923,7 @@
           "toxinAdvisory": null,
           "notes": [],
           "source": "https://myfwc.com/fishing/saltwater/recreational/bay-scallops/",
-          "checked": "2026-12-18"
+          "checked": "2026-11-17"
         },
         {
           "id": "pasco",
@@ -2591,7 +3940,7 @@
             "The 2026 Pasco season opened July 10 and was set to run through August 18 (FWC news release, July 10, 2026). It closed early on August 6."
           ],
           "source": "https://myfwc.com/fishing/saltwater/recreational/bay-scallops/",
-          "checked": "2026-12-18"
+          "checked": "2026-11-17"
         }
       ],
       "regs": {
@@ -2676,7 +4025,7 @@
             "Daily bag: 6 per person in the regular season, 12 per person in the sport season."
           ],
           "source": "https://myfwc.com/fishing/saltwater/recreational/lobster/",
-          "checked": "2026-12-18"
+          "checked": "2026-11-17"
         },
         {
           "id": "monroe-biscayne",
@@ -2711,7 +4060,7 @@
             "John Pennekamp Coral Reef State Park is closed to harvest during the sport season."
           ],
           "source": "https://myfwc.com/fishing/saltwater/recreational/lobster/",
-          "checked": "2026-12-18"
+          "checked": "2026-11-17"
         }
       ],
       "regs": {
